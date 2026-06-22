@@ -1,0 +1,53 @@
+body{
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.container{
+    border: 2px solid rgb(189, 191, 65);
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.container h1{
+    display: flex;
+    justify-content: center;
+}
+
+.container div{
+    margin: 5px;
+}
+
+.container div label{
+    font-family:'Courier New', Courier, monospace;
+    font-weight: 800;
+}
+
+.container div input{
+    vertical-align: middle;
+}
+
+.container p{
+    font-family:'Courier New', Courier, monospace;
+}
+
+.container .btn{
+    display: flex;
+    justify-content: space-around;
+}
+
+.container button{
+    background-color: rgb(224, 224, 91);
+    border:none;
+    padding: 4px 6px;
+    border-radius: 4px;
+    color: rgb(104, 111, 118);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.container button:hover{
+    transform: scale(1.04);
+    color:rgb(114, 101, 75)
+}

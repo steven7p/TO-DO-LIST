@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>To do list</title>
+        <link rel="stylesheet" href="list.css">
+        <script src="list.js" defer></script>
+    </head>
+    <body>
+        <div class="container">
+            <h1><u>TO-DO LIST</u></h1>
+            <div id="liste">
+                <div>
+                    <label for="reveil"><input class="form-input" type="checkbox" id="reveil">Se reveiller à 7h</label>
+                </div>
+                <div>
+                    <label for="bain1"><input class="form-input" type="checkbox" id="bain1">Se laver</label>
+                </div>
+                <div>
+                    <label for="brossage"><input class="form-input" type="checkbox" id="brossage">Se brosser</label>
+                </div>
+                <div>
+                    <label for="course"><input class="form-input" type="checkbox" id="course">Aller courrir</label>
+                </div>
+                <div>
+                    <label for="dej"><input class="form-input" type="checkbox" id="dej">Prendre le petit déjeuner</label>
+                </div>
+                <div>
+                    <label for="amelioration"><input class="form-input" type="checkbox" id="amelioration">Réviser les cours et faire de exercices</label>
+                </div>
+                <div>
+                    <label for="entrainement"><input class="form-input" type="checkbox"id="entrainement">Faire du sport</label>
+                </div>
+                <div>
+                    <label for="bain2"><input  class="form-input" type="checkbox" id="bain2">Se laver</label>
+                </div>
+                <div>
+                    <label for="revision"><input class="form-input" type="checkbox" id="revision">Réviser</label>
+                </div>
+                <div>
+                    <label for="jeu"><input class="form-input" type="checkbox" id="jeu">Jeux videos</label>
+                </div>
+                <div>
+                    <label for="film"><input class="form-input" type="checkbox" id="film">Régarder un film</label>
+                </div>
+                <div>
+                    <label for="repos"><input class="form-input" type="checkbox" id="repos">Dormir</label>
+                </div>
+            </div>
+            <p>Le nombre de taches remplies est: <span id="score">0</span>/<span id="total">12</span></p>
+            <div class="btn">
+                <button id="ajout">Ajouter des tâches</button>
+                <button id="supprimer">Supprimer des tâches</button>
+                <button id="filtre">Filtrer</button>
+            </div>
+        </div>
+    </body>
+</html>
